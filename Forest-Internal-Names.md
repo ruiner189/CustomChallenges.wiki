@@ -1,4 +1,4 @@
-# FOREST EASY MAPS
+# Forest Easy Battles
 
 * EntryEncounter
 * Bats1
@@ -9,7 +9,7 @@
 * ForestSpiderEasy
 * StumpEncounterEasy
 
-# FOREST RANDOM BATTLES
+# Forest Random Battles
 * Bats2
 * ForestKitchenSink
 * MuchoSlimeEncounter
@@ -20,13 +20,13 @@
 * StumpPlantEncounter
 * StumpMix
 
-# FOREST ELITE ENCOUNTERS
+# Forest Elite Battles
 
 * SlimeMiniBossEncounter_HARD
 * PlantMiniboss
 * MinotaurBossEncounter
 
-# FOREST SCENARIOS
+# Forest Scenarios
 * BrambleTree
 * SunnyClearing
 * Thunderstorm
