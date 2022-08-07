@@ -1,4 +1,4 @@
-# CASTLE EASY BATTLES
+# Castle Easy Battles
 * ShieldEncounter_Easy
 * MatchingKnights_Easy
 * TeleportOnly_Easy
@@ -8,7 +8,7 @@
 * JustMirrorEasy
 * RotatingShieldEncounterEasy
 
-# CASTLE RANDOM BATTLES
+# Castle Random Battles
 * ShieldAndKnight
 * ShieldTeleport
 * BrickSlimeNormalBattle
@@ -16,6 +16,11 @@
 * ShieldClerics
 * MirrorPlantBattle
 * LightningRodArcherBattle
+
+# Castle Elite Battles
+* KnightMiniBoss
+* DemonWallMinibossMapData
+* ShieldMageMinibossMapData
 
 # CASTLE SCENARIOS
 * PeglinChef
