@@ -22,7 +22,7 @@
 * DemonWallMinibossMapData
 * ShieldMageMinibossMapData
 
-# CASTLE SCENARIOS
+# Castle Scenarios
 * PeglinChef
 * MysteriousAltarOffer
 * HaglinScouting
