@@ -8,7 +8,7 @@ First you need to decide where you want to put the challenge.
 When using either directory, you can put your challenges in their own folder. The file must end with a .json extension.
 You can have multiple files, or a single one for all your challenges.
 
-Now we need to include some information so that mod knows that this file is meant for challenges
+Now we need to include some information so that the mod knows that this file is meant for challenges
 ```json
 {
   "challenges": [
