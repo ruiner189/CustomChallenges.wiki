@@ -5,7 +5,7 @@ First you need to decide where you want to put the challenge.
 * %APPDATA%\LocalLow\Red Nexus Games Inc\Peglin\Custom Challenges\challenges
 * Bepinex Plugin folder (This will change depending on how you installed BepInEx)
 
-When using either directory, you can put your challenges in their own folder. The file must end with a .json extension
+When using either directory, you can put your challenges in their own folder. The file must end with a .json extension.
 You can have multiple files, or a single one for all your challenges.
 
 Now we need to include some information so that mod knows that this file is meant for challenges
