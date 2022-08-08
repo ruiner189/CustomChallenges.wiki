@@ -17,6 +17,7 @@
 | requiredChallenges | String Array | Challenges required for this challenge to be revealed. Use ID of the other challenges |
 
 ## Blacklist/Whitelist Keys
+Whitelist Keys will always take priority. If you have both, only the whitelist one will be used
 | Key | Type | Description |
 | --- | ---- | ----------- |
 | blacklistOrbs | String Array | What orbs are not allowed to be given as a battle reward. Does not affect Scenarios. See [Orb Internal Names](https://github.com/ruiner189/CustomChallenges/wiki/Orb-Internal-Names#internal-names) for list of valid names
