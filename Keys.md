@@ -1,0 +1,79 @@
+## Required Keys
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| id | String | ID used for tracking this challenge |
+| name | String | Display name for challenge |
+
+##  Information Keys
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| description | String | NOT YET IMPLEMTED |
+| author | String | Who created this challenge |
+
+## Requirement Keys
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| requiredMods | String Array | Mods required for this challenge to work. Use the GUID of the mod |
+| requiredChallenges | String Array | Challenges required for this challenge to be revealed. Use ID of the other challenges |
+
+## Blacklist/Whitelist Keys
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| blacklistOrbs | String Array | What orbs are not allowed to be given as a battle reward. Does not affect Scenarios. See [Orb Internal Names](https://github.com/ruiner189/CustomChallenges/wiki/Orb-Internal-Names#internal-names) for list of valid names
+| whitelistOrbs | String Array | What orbs are allowed to be given as a battle reward. Removes all others. Does not affect Scenarios. See [Orb Internal Names](https://github.com/ruiner189/CustomChallenges/wiki/Orb-Internal-Names#internal-names) for list of valid names
+| blacklistRelics | String Array | What relics are not allowed to be given as a battle reward. Does not affect Scenarios. See [Relic Effect Names](https://github.com/ruiner189/CustomChallenges/wiki/Relic-Interal-Names#relic-effect-name) for list of valid names
+| whitelistRelics | String Array | What relics are allowed to be given as a battle reward. Removes all others. Does not affect Scenarios. See [Relic Effect Names](https://github.com/ruiner189/CustomChallenges/wiki/Relic-Interal-Names#relic-effect-name) for list of valid names
+| blacklistScenarios | String Array | What Scenarios are not allowed to occur. See [Forest Scenarios](https://github.com/ruiner189/CustomChallenges/wiki/Forest-Internal-Names#forest-scenarios), [Castle Scenarios](https://github.com/ruiner189/CustomChallenges/wiki/Castle-Internal-Names#castle-scenarios), and [Mine Scenarios](https://github.com/ruiner189/CustomChallenges/wiki/Mines-Internal-Names#mines-scenarios) for list of valid names
+| whitelistScenarios | String Array | What Scenarios are allowed to occur. Removes all others. See [Forest Scenarios](https://github.com/ruiner189/CustomChallenges/wiki/Forest-Internal-Names#forest-scenarios), [Castle Scenarios](https://github.com/ruiner189/CustomChallenges/wiki/Castle-Internal-Names#castle-scenarios), and [Mine Scenarios](https://github.com/ruiner189/CustomChallenges/wiki/Mines-Internal-Names#mines-scenarios) for list of valid names
+| blacklistBattles | String Array | What Battles are not allowed to occur. See [Forest Battles](https://github.com/ruiner189/CustomChallenges/wiki/Forest-Internal-Names#forest-easy-battles), [Castle Battles](https://github.com/ruiner189/CustomChallenges/wiki/Castle-Internal-Names#castle-easy-battles), and [Mine Battles](https://github.com/ruiner189/CustomChallenges/wiki/Mines-Internal-Names#mines-easy-battles) for list of valid names
+| whitelistBattles | String Array | What Battles are allowed to occur. Removes all others. See [Forest Battles](https://github.com/ruiner189/CustomChallenges/wiki/Forest-Internal-Names#forest-easy-battles), [Castle Battles](https://github.com/ruiner189/CustomChallenges/wiki/Castle-Internal-Names#castle-easy-battles), and [Mine Battles](https://github.com/ruiner189/CustomChallenges/wiki/Mines-Internal-Names#mines-easy-battles) for list of valid names
+| blacklistEliteBattles | String Array | What Elite Battles are not allowed to occur. See [Forest Elite Battles](https://github.com/ruiner189/CustomChallenges/wiki/Forest-Internal-Names#forest-elite-battles), [Castle Elite Battles](https://github.com/ruiner189/CustomChallenges/wiki/Castle-Internal-Names#castle-elite-battles), and [Mine Elite Battles](https://github.com/ruiner189/CustomChallenges/wiki/Mines-Internal-Names#mines-elite-battles) for list of valid names
+| whitelistEliteBattles | String Array | What Elite Battles are allowed to occur. Removes all others. See [Forest Elite Battles](https://github.com/ruiner189/CustomChallenges/wiki/Forest-Internal-Names#forest-elite-battles), [Castle Elite Battles](https://github.com/ruiner189/CustomChallenges/wiki/Castle-Internal-Names#castle-elite-battles), and [Mine Elite Battles](https://github.com/ruiner189/CustomChallenges/wiki/Mines-Internal-Names#mines-elite-battles) for list of valid names
+
+## Starting Keys
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| startingOrbs | String Array | What orbs the player starts with. Use [Orb Prefab Names](https://github.com/ruiner189/CustomChallenges/wiki/Orb-Internal-Names#prefab-names) for list of valid names |
+| startingRelics | String Array | What relic the player starts with. Use [Relic Effect Names](https://github.com/ruiner189/CustomChallenges/wiki/Relic-Interal-Names#relic-effect-name) for list of valid names |
+| startingAct | Integer | What act the player starts on. Valid Entries: 1 2 3 |
+| startingRefreshes | Integer | How many refreshes the board starts with |
+| startingCrits | Integer | How many crits the board starts with |
+| skipStartingRelic | Boolean | Setting to true will skip the starting relic |
+| maxHealth | Integer | Max Health the player starts with |
+| enemyHealthMultiplier | Float | How much the enemy health should increase/decrease. |
+
+## Special Keys
+### Damage
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| permanentDamage | Boolean | Setting to true will make the player lose max health when damaged |
+| immuneScenarioDamage | Boolean | Setting to true will make all scenario damage do 0 damage |
+| riggedBombSelfDamage | Integer | How much self-damage rigged bombs do to the player |
+
+### Rewards
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| preventNewOrbs | Boolean | Setting to true will make it so  the player no longer gets orbs as a battle reward. Does not affect scenarios |
+| preventOrbUpgrades | Boolean | Setting to true will make it so the player no longer gets an upgrade option as a battle reward. Does not affect scenarios |
+| preventPegMinigame | Boolean | Setting to true will remove all peg pachinko minigames from event spaces |
+
+### Prediction
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| predictionBounces | Integer | How many prediction bounces are used |
+
+### Map
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| battleToEliteConversionChance | Float | Between 0.0 and 1.0. Converts regular battles to elite battles. Does not affect the first three spaces |
+
+### Battle Mechanics
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| enrageThreshold | Integer | Minimum amount of damage the player needs to deal to an enemy. If met, increases the enemy damage |
+| enrageAmount | Integer | Amount of damage to increase the enemy when enrageThreshold is met |
+
+## Cruciball Keys
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| allowCruciball | bool | Allows the player to continue the challenge with cruciball levels. Cruciball Levels are challenge dependant. CURRENTLY NOT IMPLEMENTED |
