@@ -17,7 +17,7 @@ Now we need to include some information so that the mod knows that this file is 
 }
 ```
 
-Now we are going to create our first challenge
+With the taken care of, now all we have to do is add the required keys from https://github.com/ruiner189/CustomChallenges/wiki/Keys
 ```json
 {
   "challenges": [
@@ -30,7 +30,7 @@ Now we are going to create our first challenge
 }
 ```
 
-And that's it! You now have your own challenge. But right now it's a bit bare, so let's add some different [keys](https://github.com/ruiner189/CustomChallenges/wiki/Keys) to make it more unique.
+And that's it! You now have made your own challenge. But right now it's a bit bare, so let's add some different [keys](https://github.com/ruiner189/CustomChallenges/wiki/Keys) to make it more unique.
 ```json
 {
   "challenges": [
@@ -74,7 +74,7 @@ The player starts with only a single stone, and can't upgrade it. Now that's a c
 }
 ```
 
-There's one final thing. While the player can't get new orbs from battles, they still can from scenarios and other sources. So let's remove them
+There's one final thing. While the player can't get new orbs from battles, they can get orbs from scenarios and other sources. So let's remove them
 ```json
 {
   "challenges": [
