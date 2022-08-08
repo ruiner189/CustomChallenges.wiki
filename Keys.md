@@ -7,7 +7,7 @@
 ##  Information Keys
 | Key | Type | Description |
 | --- | ---- | ----------- |
-| description | String | NOT YET IMPLEMTED |
+| description | String | NOT YET IMPLEMENTED|
 | author | String | Who created this challenge |
 
 ## Requirement Keys
