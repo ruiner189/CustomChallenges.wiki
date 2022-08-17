@@ -51,6 +51,7 @@
 | Rallying Heart | ADDITIONAL_END_BATTLE_HEAL |
 | Recombombulator | BOMBS_RESPAWN |
 | Refillibuster | REFRESH_DAMAGES_PEG_COUNT |
+| Refresher Course | REFRESH_BUFF |
 | Refreshield | REFRESH_BOARD_ON_RELOAD |
 | Refreshing Punch | REFRESH_PEGS_SPLASH |
 | Refreshiv | REFRESH_BOARD_ON_ENEMY_KILLED |
