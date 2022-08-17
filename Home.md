@@ -2,4 +2,4 @@
 
 Looking to create a challenge? Start over [here](https://github.com/ruiner189/CustomChallenges/wiki/Creating-A-Challenge)!
 
-# This wiki is current under construction
+# This wiki is currently under construction
