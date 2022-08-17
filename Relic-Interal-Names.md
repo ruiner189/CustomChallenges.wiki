@@ -28,6 +28,7 @@
 | Grabby Hand | FLYING_HORIZONTAL_PIERCE |
 | Haglin's Satchel | ADD_ORBS_AND_UPGRADE |
 | Heavy Shaft Potion | CRIT_ALSO_REFRESH |
+| Hero's Backpack | ADJACENCY_BONUS |
 | Improved Catalyst | ADDITIONAL_BOMB_DAMAGE |
 | Inconspicuous Ring | BOUNCERS_COUNT |
 | Infernal Ingot | LIFESTEAL_PEG_HITS |
