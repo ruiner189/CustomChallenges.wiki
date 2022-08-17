@@ -10,7 +10,7 @@
 | description | String | NOT YET IMPLEMENTED|
 | author | String | Who created this challenge |
 
-## Requirement Keys
+## Required Keys
 | Key | Type | Description |
 | --- | ---- | ----------- |
 | requiredMods | String Array | Mods required for this challenge to work. Use the GUID of the mod |
