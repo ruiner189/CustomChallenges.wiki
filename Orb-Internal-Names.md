@@ -133,6 +133,7 @@ VampireOrb-Lvl3
 | Necorbmancer | necorb |
 | Ohmyogrb | destroy_peg_orb |
 | Orbelisk | orbelisk |
+| Orbsium | dense_orb |
 | Orboros | orberos |
 | Refreshorb | refreshorb |
 | Rubborb | rubber |
