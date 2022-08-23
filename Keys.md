@@ -7,7 +7,7 @@
 ##  Information Keys
 | Key | Type | Description |
 | --- | ---- | ----------- |
-| description | String | NOT YET IMPLEMENTED|
+| description | String | Short description on the challenge |
 | author | String | Who created this challenge |
 
 ## Perquisite Keys
@@ -43,6 +43,14 @@ Whitelist Keys will always take priority. If you have both, only the whitelist o
 | maxHealth | Integer | Max Health the player starts with |
 | enemyHealthMultiplier | Float | How much the enemy health should increase/decrease. |
 
+## Win Condition Keys
+Please go to https://github.com/ruiner189/CustomChallenges/wiki/Win-Condition-Example for setup
+| Key | Type | Description |
+| --- | ---- | ----------- |
+| remainingPegs | Integer | If the remaining pegs is equal or less than this value, the player automatically wins. Does not count bombs and durable pegs |
+| battleTimeLimit | Integer | Value is in seconds. How long the player has per battle. If the timer reaches 0, the player dies. |
+| globalTimeLimit | Integer | Value is in seconds. How long the player has for ALL battles. If the timer reaches 0, the player dies. |
+
 ## Special Keys
 ### Damage
 | Key | Type | Description |
@@ -77,4 +85,4 @@ Whitelist Keys will always take priority. If you have both, only the whitelist o
 ## Cruciball Keys
 | Key | Type | Description |
 | --- | ---- | ----------- |
-| allowCruciball | bool | Allows the player to continue the challenge with cruciball levels. Cruciball Levels are challenge dependant. CURRENTLY NOT IMPLEMENTED |
+| allowCruciball | bool | Allows the player to continue the challenge with cruciball levels. Cruciball Levels are challenge dependant. |
