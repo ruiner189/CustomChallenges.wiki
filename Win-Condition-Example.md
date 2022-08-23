@@ -1,6 +1,6 @@
 Win conditions (or lose conditions depending on the context) are extra ways for the player to progress. These keys are required to go into a seperate json object with the key `winConditions`
 
-**Example From Mod**
+**Example from mod**
 ```json
 {
   "id": "timeAttackIII",
