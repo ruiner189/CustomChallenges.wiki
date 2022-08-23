@@ -12,11 +12,11 @@ You can include different languages inside the challenge by adding a `localizati
       "description": "An example made to show how localization works",
       "author": "Ruiner",
       "localizationName": {
-         "English": "Localization Example"
+         "English": "Localization Example",
          "Français": "Exemple de localisation"
        },
       "localizationDescription": {
-         "English": "An example made to show how localization works"
+         "English": "An example made to show how localization works",
          "Français": "Un exemple fait pour montrer comment fonctionne la localisation"
        }
     }
