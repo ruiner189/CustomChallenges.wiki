@@ -101,4 +101,4 @@ The two properties we are going to add are `source` and `sourceID`
 }
 ```
 
-Localization is done outside the challenge as we want to limit the amount of online sources needed for the user to connect to when launching the Peglin. The sourceID is used to save a copy of the localization to a local file, so that the user doesn't need to be online to get the translations. 
+Localization is done outside the challenge as we want to limit the amount of online sources needed for the user to connect to when launching the Peglin. The sourceID is used to save a copy of the localization to a local file, so that the user doesn't need to be online to get the translations (they will need to be online for their first launch or if you update your localization). 
