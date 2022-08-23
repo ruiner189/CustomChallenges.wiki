@@ -17,7 +17,7 @@ Now we need to include some information so that the mod knows that this file is 
 }
 ```
 
-With the taken care of, now all we have to do is add the required keys from https://github.com/ruiner189/CustomChallenges/wiki/Keys
+With the taken care of, now all we have to do is add the required properties from https://github.com/ruiner189/CustomChallenges/wiki/Properties
 ```json
 {
   "challenges": [
@@ -30,7 +30,7 @@ With the taken care of, now all we have to do is add the required keys from http
 }
 ```
 
-And that's it! You now have made your own challenge. But right now it's a bit bare, so let's add some different [keys](https://github.com/ruiner189/CustomChallenges/wiki/Keys) to make it more unique.
+And that's it! You now have made your own challenge. But right now it's a bit bare, so let's add some different [properties](https://github.com/ruiner189/CustomChallenges/wiki/Properties) to make it more unique.
 ```json
 {
   "challenges": [
