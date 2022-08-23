@@ -41,6 +41,8 @@ As Peglin uses English as a fallback language, it is the only required language.
 * Türkçe  
 
 ## Included With Online Source
+**!WARNING! This feature is currently not available and will be in the next update**
+
 The great thing about using an online source is you can update localization without having to redistribute the files. As of the current version of the mod, only sites that export in a .tsv format can be used. In this example, we are going to use Google Sheets
 
 #### Google Sheets Example
