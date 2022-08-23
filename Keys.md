@@ -7,7 +7,7 @@
 ##  Information Keys
 | Key | Type | Description |
 | --- | ---- | ----------- |
-| description | String | Short description on the challenge |
+| description | String | Short description for this challenge |
 | author | String | Who created this challenge |
 
 ## Perquisite Keys
