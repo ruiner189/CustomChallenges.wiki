@@ -81,7 +81,7 @@ The first thing we want to do is let the challenge know that it's using an exter
 }
 ```
 
-Now we are going to add a new json object. This object will be included in the source object, and will have the key `localization`.
+Now we are going to add a new json object. This object will be included in the source object, and will be called `localization`.
 The two properties we are going to add are `source` and `sourceID`
 ```json
 {
