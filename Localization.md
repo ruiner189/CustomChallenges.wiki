@@ -65,7 +65,7 @@ After you have your spreadsheet ready, we have to publish it so it's available f
 
 ![image](https://user-images.githubusercontent.com/47389474/186046664-e4ce5eb8-b85b-42be-a551-7e2be74ee06b.png)
 
-## Adding an online source to challenge
+## Adding an online source to your challenge
 The first thing we want to do is let the challenge know that it's using an external source.
 ```json
 {
