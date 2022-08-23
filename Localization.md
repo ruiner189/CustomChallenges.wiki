@@ -23,12 +23,19 @@ You can include different languages inside the challenge by adding a `localizati
   ]
 }
 ```
-As Peglin uses English as a fallback language, it is the only required language. Accepted languages are as follows:
-English
-Français
-Español
-Deutsch
-Nederlands
-Italiano
-Português do Brasil
-Русский
+As Peglin uses English as a fallback language, it is the only required language. Accepted languages are as follows:  
+English  
+Français  
+Español  
+Deutsch  
+Nederlands  
+Italiano  
+Português do Brasil  
+Русский  
+简体中文  
+繁体中文  
+日本語  
+한국어  
+Svenska  
+Polski  
+Türkçe  
